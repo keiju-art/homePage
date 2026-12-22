@@ -612,6 +612,23 @@ nav a:hover::after { transform: scaleX(1); }
   font-size: 0.78rem;
   color: var(--text-mute);
 }
+.news-credit {
+  margin-top: 7px;
+  font-size: 0.7rem;
+  line-height: 1.6;
+  color: var(--text-mute);
+  letter-spacing: 0.04em;
+}
+.news-credit .role {
+  color: var(--gold);
+  font-size: 0.6rem;
+  letter-spacing: 0.14em;
+  margin-right: 5px;
+}
+.news-credit .sep {
+  margin: 0 9px;
+  opacity: 0.35;
+}
 .news-arrow {
   font-size: 1.2rem;
   color: var(--gold-dim);
